@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IcePros Hockey School</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="nav-inner">
+      <span class="logo">🏒 IcePros</span>
+      <ul>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#coaches">Coaches</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact" class="btn-nav">Sign Up</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="tagline">WHERE CHAMPIONS ARE MADE</p>
+      <h1>Train Like a Pro.<br/>Play Like a Champion.</h1>
+      <p class="hero-sub">IcePros Hockey School develops skaters of all levels — from first-timers to future draft picks. On-ice excellence starts here.</p>
+      <div class="hero-btns">
+        <a href="#programs" class="btn-primary">Explore Programs</a>
+        <a href="#contact" class="btn-secondary">Free Trial Skate →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span>500+</span><p>Alumni in Pro Leagues</p></div>
+        <div class="stat"><span>20+</span><p>Years on the Ice</p></div>
+        <div class="stat"><span>98%</span><p>Would Recommend</p></div>
+      </div>
+    </div>
+    <div class="hero-rink">
+      <div class="rink-graphic">
+        <div class="ice"></div>
+        <div class="center-circle"></div>
+        <div class="center-dot"></div>
+        <div class="blue-line left"></div>
+        <div class="blue-line right"></div>
+        <div class="goal left-goal"></div>
+        <div class="goal right-goal"></div>
+        <div class="puck">🏒</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PROGRAMS -->
+  <section id="programs" class="section programs">
+    <h2>Our Programs</h2>
+    <p class="section-sub">Built for every age and skill level</p>
+    <div class="cards">
+      <div class="card">
+        <div class="card-icon">⛸️</div>
+        <h3>Little Skaters</h3>
+        <p class="age">Ages 4–7</p>
+        <p>First steps on ice — balance, gliding, and falling safely. Zero-pressure fun guaranteed.</p>
+        <span class="badge">Beginner</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">🥅</div>
+        <h3>Power Forwards</h3>
+        <p class="age">Ages 8–13</p>
+        <p>Stickhandling, shooting mechanics, and team play. Build the fundamentals that matter most.</p>
+        <span class="badge">Intermediate</span>
+      </div>
+      <div class="card featured">
+        <div class="card-icon">🏆</div>
+        <h3>Elite Academy</h3>
+        <p class="age">Ages 14–18</p>
+        <p>High-performance training used by scouts. Speed, edge work, game IQ, and leadership.</p>
+        <span class="badge">Advanced</span>
+      </div>
+      <div class="card">
+        <div class="card-icon">🧊</div>
+        <h3>Adult League Prep</h3>
+        <p class="age">18+</p>
+        <p>Never too late to play. Weekend warriors and new adults welcome — no experience needed.</p>
+        <span class="badge">All Levels</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COACHES -->
+  <section id="coaches" class="section coaches">
+    <h2>Meet the Coaches</h2>
+    <p class="section-sub">Former pros. Full-time mentors.</p>
+    <div class="coach-grid">
+      <div class="coach-card">
+        <div class="avatar">🧔</div>
+        <h3>Coach Mike Larson</h3>
+        <p class="title">Head Coach & Founder</p>
+        <p>12 seasons in the AHL. 3× championship winner. Mike built IcePros from a single outdoor rink in 2004.</p>
+      </div>
+      <div class="coach-card">
+        <div class="avatar">👩</div>
+        <h3>Coach Sara Nguyen</h3>
+        <p class="title">Skills & Skating Director</p>
+        <p>Olympic development program alumna. Sara's edge-work curriculum has been adopted by 6 regional leagues.</p>
+      </div>
+      <div class="coach-card">
+        <div class="avatar">🧑</div>
+        <h3>Coach Dmitri Volkov</h3>
+        <p class="title">Goalie Coach</p>
+        <p>Played 8 seasons internationally. Dmitri has trained goalies who now play in NCAA Div I programs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section testimonials">
+    <h2>What Players Say</h2>
+    <div class="testimonial-grid">
+      <div class="testimonial">
+        <p>"IcePros completely transformed my son's game. He went from nervous on skates to leading scorer in just one season."</p>
+        <span>— Jamie R., parent of U12 player</span>
+      </div>
+      <div class="testimonial">
+        <p>"I signed up as a 35-year-old beginner. The coaches made me feel like I belonged from day one. Now I play twice a week."</p>
+        <span>— Marcus T., Adult League</span>
+      </div>
+      <div class="testimonial">
+        <p>"The Elite Academy gave me the edge I needed. Got recruited by my college team after my second summer session."</p>
+        <span>— Taylor K., NCAA player</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact" class="section cta">
+    <div class="cta-inner">
+      <h2>Ready to Hit the Ice?</h2>
+      <p>Sign up for a free trial skate — no gear required. We'll have you gliding in no time.</p>
+      <form class="signup-form" onsubmit="handleSubmit(event)">
+        <input type="text" placeholder="Your name" required />
+        <input type="email" placeholder="Email address" required />
+        <select>
+          <option value="">Select a program</option>
+          <option>Little Skaters (4–7)</option>
+          <option>Power Forwards (8–13)</option>
+          <option>Elite Academy (14–18)</option>
+          <option>Adult League Prep (18+)</option>
+        </select>
+        <button type="submit" class="btn-primary">Claim My Free Skate 🏒</button>
+      </form>
+      <p id="form-msg" style="display:none; margin-top:1rem; font-weight:600; color:#00d4ff;">
+        🎉 You're on the list! We'll be in touch soon.
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>🏒 IcePros Hockey School · Est. 2004 · Made with ❤️ and cold ice</p>
+    <p style="margin-top:0.5rem; font-size:0.8rem; opacity:0.5;">© 2026 IcePros. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
